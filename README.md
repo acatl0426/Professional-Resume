@@ -3,7 +3,7 @@
 
 ### Ph.D. Student | Historical Archaeologist | Educator
 
-![Professional Headshot](headshot.jpg)
+<img src="headshot.png" alt="Professional Headshot" width="200"> 
 
 ## Contact Information
 
